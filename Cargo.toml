@@ -50,7 +50,7 @@ rand = "0.8"
 
 # SSH (for deploy). RSA feature disabled: pulls in the `rsa` crate which has
 # no fix for RUSTSEC-2023-0071 (Marvin timing attack). ed25519 keys unaffected.
-russh = { version = "0.63.3", default-features = false, features = ["flate2", "aws-lc-rs"] }
+russh = { version = "0.65.4", default-features = false, features = ["flate2", "aws-lc-rs"] }
 
 # Shell path expansion
 shellexpand = "3"
